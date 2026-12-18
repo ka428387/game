@@ -1,0 +1,15 @@
+# Mac が勝手に作るファイル
+.DS_Store
+
+# 秘密の値（キー・パスワード）
+.env
+.env.*
+.dev.vars
+.wrangler/
+
+# 実データ（公開リポジトリなので入れない）
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.pdf
